@@ -93,9 +93,9 @@ python3 validar_eu_fui.py caminho/para/eu_fui.html
 
 ## Estatísticas atuais
 
-- **121 shows** · **86 bandas** · **14 países** · **8 cidades** · **9 festivais**
+- **124 shows** · **88 bandas** · **14 países** · **8 cidades** · **9 festivais**
 - Primeiro show: 20/01/2007 (Donavon Frankenreiter + Ben Harper, Florianópolis)
-- Último registrado: 16/05/2026 (Korn, Allianz Parque, São Paulo)
+- Último registrado: 15/10/2026 (Amorphis, Tork n' Roll, Curitiba)
 - **52 shows com \*Pri**
 
 ---
@@ -109,7 +109,7 @@ python3 validar_eu_fui.py caminho/para/eu_fui.html
 - **7 abas:** Visão Geral · Setlists · Busca por Música · Comparação · Ranking ·
   Estilos (10 gêneros) · Outros Eventos
 - **Ranking:** colunas fixas 45% banda / 35% anos / 20% país
-- **Setlists:** número `#001–#121`, banda + bandeira + país, data e local,
+- **Setlists:** número `#001–#124`, banda + bandeira + país, data e local,
   `*Pri` em laranja se `true`, setlist numerado + duração estimada (~4 min/música)
 
 ## Design do DOCX ⚠️ (não re-verificado; confirmar quando o `gerar_eu_fui.js` estiver disponível)

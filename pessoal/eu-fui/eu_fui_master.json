@@ -3232,6 +3232,32 @@
         "Blood & Water",
         "Chaotic"
       ]
+    },
+    {
+      "n": 124,
+      "banda": "AMORPHIS",
+      "pais": "🇫🇮 Finlândia",
+      "data": "15/10/2026",
+      "local": "Tork n' Roll, Curitiba – PR",
+      "pri": false,
+      "sets": [
+        "Bones",
+        "Light and Shadow",
+        "Silver Bride",
+        "Wrong Direction",
+        "Death of a King",
+        "Fog to Fog",
+        "Thousand Lakes",
+        "The Castaway",
+        "The Lantern",
+        "The Moon",
+        "Sampo",
+        "The Smoke",
+        "Black Winter Day",
+        "Dancing Shadow",
+        "House of Sleep",
+        "The Bee"
+      ]
     }
   ],
   "festivais": [
@@ -3479,6 +3505,7 @@
       "genero": "Melodic Death & Progressive Metal",
       "desc": "Metal escandinavo de alta técnica e melodia intensa. Riffs agressivos coexistem com passagens melódicas elaboradas e vocais limpos ou guturais.",
       "bandas": [
+        "Amorphis",
         "Arch Enemy",
         "Cradle of Filth",
         "Evergrey",
